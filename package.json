@@ -11,6 +11,8 @@
   "description": "",
   "dependencies": {
     "crypto-js": "^4.2.0",
-    "hex2ascii": "^0.0.3"
+    "hex2ascii": "^0.0.3",
+    "mongodb": "^6.20.0",
+    "mongoose": "^8.19.2"
   }
 }

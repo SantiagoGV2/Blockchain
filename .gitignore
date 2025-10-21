@@ -1,0 +1,43 @@
+# ============================
+# Node.js - Gitignore estándar
+# ============================
+
+# Dependencias
+node_modules/
+
+# Archivos de entorno (contienen contraseñas o URIs sensibles)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Cache y temporales
+*.cache
+.cache/
+dist/
+tmp/
+temp/
+
+# Archivos de compilación y cobertura
+coverage/
+*.lcov
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de editor o IDE
+.vscode/
+.idea/
+*.swp
+
+# Archivos de pruebas locales
+*.test.j*
